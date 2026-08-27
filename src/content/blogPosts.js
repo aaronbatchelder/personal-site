@@ -9,20 +9,7 @@ export const blogPosts = [
     date: 'August 26, 2026',
     pubDate: '2026-08-26',
     heroImage: '/og-images/120-days-in.png',
-    images: [
-      { src: '/images/blog/120-days-in/cover.png', alt: 'Cover card: What 120 days on an AI-native team taught me about product' },
-      { src: '/images/blog/120-days-in/card-01.png', alt: 'Card 1: The IC PM job got smaller and more important at the same time' },
-      { src: '/images/blog/120-days-in/card-02.png', alt: 'Card 2: Building on an AI-native team is really, really fun' },
-      { src: '/images/blog/120-days-in/card-03.png', alt: 'Card 3: Figma-first, pixel-first design is going to die' },
-      { src: '/images/blog/120-days-in/card-04.png', alt: 'Card 4: Proto-shipping, prototyping that ships' },
-      { src: '/images/blog/120-days-in/card-05.png', alt: 'Card 5: The PDLC has collapsed in on itself' },
-      { src: '/images/blog/120-days-in/card-06.png', alt: 'Card 6: Engineering now pushes back on me for cutting scope' },
-      { src: '/images/blog/120-days-in/card-07.png', alt: 'Card 7: I ship code daily, sometimes several times a day' },
-      { src: '/images/blog/120-days-in/card-08.png', alt: 'Card 8: Stakeholder review is an agent loop' },
-      { src: '/images/blog/120-days-in/card-09.png', alt: 'Card 9: I am not worried about AI taking product and design jobs' },
-      { src: '/images/blog/120-days-in/card-10.png', alt: 'Card 10: Why the AI labs go on hiring sprees for PMs and designers' },
-      { src: '/images/blog/120-days-in/close.png', alt: 'Closing card: Four months in' },
-    ],
+    images: [],
     content: `A bit less than 4 months ago I joined [Becoming You Labs](https://becomingyoulabs.com) as our CPO, stepping into a new hybrid role of product leader and IC PM on a truly AI-native team. We've integrated AI tooling from the ground-up in the way we work and build products. And like many, it's challenged assumptions and previously held beliefs about how software is built and the role of product.
 
 Here's what I've learned so far, and a few hot takes, from working on an AI-native team.
@@ -86,34 +73,7 @@ FOUR MONTHS IN
 To some extent I feel like I've unlearned as much as I've learned. I don't know exactly where this goes, but I know I'm never going back to the old way of building.
 
 If any of this resonated, I'd love to compare notes.
-
-THE CARD DECK
-
-I put these ten learnings into a set of cards, included below if you'd rather skim them that way.
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]
-
-[IMAGE]`
+`
   },
   {
     id: 'ai-agents-fall-for-ads',
