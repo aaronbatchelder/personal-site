@@ -4,7 +4,7 @@
 
 Aaron Batchelder is a seasoned product leader with 13+ years of experience building impactful B2C and B2B2C products, as well as the teams behind them. He got his start in 2011 as an entrepreneur in the mobile space, and is as comfortable taking a product from 0→1 as he is evolving a decade-old platform while driving meaningful outcomes.
 
-Today, Aaron is a Director of Product at Teachable, leading teams across learning, commerce, third-party solutions and APIs, and trust & safety. His focus is turning ambiguity into clear direction and ensuring the teams he oversees ship high-quality work that matters to customers and the business.
+Today, Aaron is CPO at Becoming You Labs, working as a hybrid product leader and IC PM on an AI-native team. He was previously Director of Product at Teachable, a creator economy platform that has powered $2B+ in sales, leading teams across learning, commerce, third-party solutions and APIs, and trust & safety.
 
 Outside of work, you'll find Aaron up in apple trees in the fall foraging for cider press apples, hanging out with his family, or up late after his toddler goes to bed building side projects with LLMs.
 
@@ -53,9 +53,13 @@ The process was collaborative: Aaron provided screenshots and feedback, Claude d
 
 ## Professional Background
 
-### Current Role: Director of Product at Teachable
+### Current Role: CPO at Becoming You Labs
 
-Leading teams across:
+A hybrid role spanning product leadership and IC PM work on a team that is AI-native from the ground up. Aaron writes about what that has changed in "What 120 Days on an AI-Native Team Taught Me About Product" (see Writing below).
+
+### Previous Role: Director of Product at Teachable
+
+Led teams across:
 - Learning experiences
 - Commerce
 - Third-party solutions and APIs

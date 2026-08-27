@@ -6,7 +6,7 @@ const BIO_CONTENT = `Hi there! I'm Aaron Batchelder. Thanks for stopping by and 
 
 By nature, I'm a builder - and a product leader with 13+ years shipping B2C and B2B2C products. I got my start in 2011 as an entrepreneur in mobile (7M+ downloads, exited), and I'm as comfortable taking a product from 0→1 as I am evolving a mature platform and growing the teams that ship them.
 
-Today, I'm Director of Product at Teachable, a creator economy platform that's powered $2B+ in sales. I lead 6 pods across commerce, learning experience, trust & safety, developer experience, APIs & integrations, core services, and mobile. My focus is turning ambiguity into clear direction and ensuring teams ship work that actually matters.
+Today, I'm CPO at Becoming You Labs. Previously I was Director of Product at Teachable, a creator economy platform that's powered $2B+ in sales.
 
 I stay closer to the craft than most product leaders. I build tools myself, regularly prototype and experiment with AI, and train teams to do the same.
 
@@ -30,7 +30,7 @@ export function AboutMeWindow({ windowProps }) {
           />
           <div className="about-me-intro">
             <h1 className="about-me-name">Aaron Batchelder</h1>
-            <p className="about-me-title">Director of Product at Teachable</p>
+            <p className="about-me-title">CPO at Becoming You Labs</p>
           </div>
         </div>
 
