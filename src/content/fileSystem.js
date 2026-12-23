@@ -68,7 +68,7 @@ export const fileSystem = {
 
 I'm a builder-first product leader with 15+ years of shipping products people actually use. Today I'm Chief Product Officer at Becoming You Labs, where I work on an AI-native team and ship PRs every day across design, product and engineering. I design, spec and ship with AI agents, end to end.
 
-Before that, I spent five years as Head of Product at Teachable, a creator economy platform that's powered $2B+ in sales, leading eight product teams across commerce, trust and safety, growth and APIs.
+Before that, I was a product leader at Teachable, a creator economy platform that's powered $2B+ in sales, where I led product teams across commerce, trust and safety, growth and APIs.
 
 Earlier, I founded Social Mason, which passed 7 million downloads before it was acquired, and co-founded Laughable, once the highest-rated podcast app in the App Store. I also ran WeWork's global conference room and desk booking product, and worked on products for TB12, Hibbett Sports and Vanguard at Prolific Interactive.
 

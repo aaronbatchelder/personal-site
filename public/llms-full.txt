@@ -4,7 +4,7 @@
 
 Aaron Batchelder is an exited founder and builder-first product leader with 15+ years of shipping products people actually use. He designs, specs and ships with AI agents, end to end.
 
-Today, Aaron is Chief Product Officer at Becoming You Labs, where he works on an AI-native team and ships PRs every day across design, product and engineering. Before that, he spent five years as Head of Product at Teachable, a creator economy platform that has powered $2B+ in sales, leading eight product teams across commerce, trust and safety, growth and APIs.
+Today, Aaron is Chief Product Officer at Becoming You Labs, where he works on an AI-native team and ships PRs every day across design, product and engineering. Before that, he was a product leader at Teachable, a creator economy platform that has powered $2B+ in sales, where he led product teams across commerce, trust and safety, growth and APIs.
 
 Earlier, he founded Social Mason, which passed 7 million downloads before it was acquired, and co-founded Laughable, once the highest-rated podcast app in the App Store. He also ran WeWork's global conference room and desk booking product, and worked on products for TB12, Hibbett Sports and Vanguard at Prolific Interactive.
 
@@ -61,9 +61,9 @@ The process was collaborative: Aaron provided screenshots and feedback, Claude d
 
 A hybrid role spanning product leadership and IC work on a team that is AI-native from the ground up: Aaron ships PRs every day across design, product and engineering. He writes about what that has changed in "What 120 Days on an AI-Native Team Taught Me About Product" (see Writing below).
 
-### Previous Role: Head of Product at Teachable (five years)
+### Previous Role: Product leader at Teachable
 
-Led eight product teams across:
+Led product teams across:
 - Commerce
 - Trust and safety
 - Growth
