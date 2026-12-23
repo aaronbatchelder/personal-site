@@ -4,7 +4,7 @@
 
 ## About
 
-Aaron Batchelder is an exited founder and Chief Product Officer at Becoming You Labs, where he designs, specs and ships with AI agents, end to end, on an AI-native team. He has 15+ years of experience building products. He was previously a product leader at Teachable, founded Social Mason (7M+ downloads, acquired), and co-founded the podcast app Laughable.
+Aaron Batchelder is an exited founder and Chief Product Officer at Becoming You Labs, where he designs, specs and ships with AI agents, end to end, on an AI-native team. He has 14+ years of experience building products. He was previously a product leader at Teachable, founded Social Mason (7M+ downloads, acquired), and co-founded the podcast app Laughable.
 
 ## Site
 

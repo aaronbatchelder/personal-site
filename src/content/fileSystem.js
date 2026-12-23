@@ -66,11 +66,11 @@ export const fileSystem = {
       title: 'Bio',
       content: `Hi there 👋! I'm Aaron Batchelder. Thanks for stopping by and feel free to say hi! Oh, and don't forget to check out the Games folder before you leave. There are a few classics in there.
 
-I'm a builder-first product leader with 15+ years of shipping products people actually use. Today I'm Chief Product Officer at Becoming You Labs, where I work on an AI-native team and ship PRs every day across design, product and engineering. I design, spec and ship with AI agents, end to end.
+I'm a builder-first product leader with 14+ years of shipping products people actually use. Today I'm Chief Product Officer at Becoming You Labs, where I work on an AI-native team and ship PRs every day across design, product and engineering. I design, spec and ship with AI agents, end to end.
 
 Before that, I was a product leader at Teachable, a creator economy platform that's powered $2B+ in sales, where I led product teams across commerce, trust and safety, growth and APIs.
 
-Earlier, I founded Social Mason, which passed 7 million downloads before it was acquired, and co-founded Laughable, once the highest-rated podcast app in the App Store. I also ran WeWork's global conference room and desk booking product, and worked on products for TB12, Hibbett Sports and Vanguard at Prolific Interactive.
+Earlier, I founded Social Mason, which passed 7 million downloads before it was acquired, and co-founded Laughable, one of the highest-rated podcast apps in the App Store. I also ran WeWork's global conference room and desk booking product, and worked on products for TB12, Hibbett Sports and Vanguard at Prolific Interactive.
 
 I still build on nights and weekends, usually after my toddler goes to bed, with my llama friends (LLMs). Lately that's mostly tools for AI agents, like ShellMail (email inboxes for agents). You'll find them in the Projects folder, and I share what I learn along the way on the blog.
 
