@@ -1,21 +1,47 @@
 import { useState } from 'react';
 import { Window } from './Window';
 
+// Public, insert-only key: row-level security lets it add a subscriber but never read the list.
+const SUPABASE_URL = 'https://egdxjnyfluodhwbhyyfe.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_LdwdvZztu5HsbGdamNE8Rw_vDN_bW9M';
+
+async function saveSubscriber(email) {
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/newsletter_subscribers`, {
+    method: 'POST',
+    headers: {
+      apikey: SUPABASE_PUBLISHABLE_KEY,
+      'Content-Type': 'application/json',
+      Prefer: 'return=minimal',
+    },
+    body: JSON.stringify({ email: email.trim() }),
+  });
+  // 409 means this address is already subscribed, which is a success for the visitor.
+  if (!res.ok && res.status !== 409) {
+    throw new Error(`Subscribe failed: ${res.status}`);
+  }
+}
+
 export function SubscribeWindow({ windowProps, onSuccess }) {
   const [email, setEmail] = useState('');
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState('idle'); // idle | saving | done | error
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    if (email) {
-      setSubmitted(true);
+    if (!email || status === 'saving') return;
+    setStatus('saving');
+    try {
+      await saveSubscriber(email);
+      setStatus('done');
+      window.gtag?.('event', 'sign_up', { method: 'newsletter' });
       onSuccess?.(email);
+    } catch {
+      setStatus('error');
     }
   };
 
   return (
     <Window {...windowProps} className="form-window">
-      {submitted ? (
+      {status === 'done' ? (
         <div style={{ textAlign: 'center', padding: '20px' }}>
           <h2 style={{ fontFamily: 'var(--font-chicago)', marginBottom: '16px' }}>
             Thanks for subscribing!
@@ -43,11 +69,17 @@ export function SubscribeWindow({ windowProps, onSuccess }) {
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
               required
+              disabled={status === 'saving'}
             />
           </div>
+          {status === 'error' && (
+            <p role="alert" style={{ fontFamily: 'var(--font-geneva)', fontSize: '12px', marginTop: '8px' }}>
+              Something went wrong. Please try again in a moment.
+            </p>
+          )}
           <div style={{ textAlign: 'center', marginTop: '8px' }}>
-            <button type="submit" className="mac-button primary">
-              Subscribe
+            <button type="submit" className="mac-button primary" disabled={status === 'saving'}>
+              {status === 'saving' ? 'Subscribing…' : 'Subscribe'}
             </button>
           </div>
         </form>

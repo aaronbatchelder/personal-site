@@ -18,14 +18,6 @@ export const fileSystem = {
         { id: 'contact', name: 'Contact', type: 'document', content: 'contact' },
       ]
     },
-    'portfolio': {
-      name: 'My Portfolio',
-      items: [
-        { id: 'project-1', name: 'Dispute Drop', type: 'document', content: 'project1' },
-        { id: 'project-2', name: 'Project Two', type: 'document', content: 'project2' },
-        { id: 'project-3', name: 'Project Three', type: 'document', content: 'project3' },
-      ]
-    },
     'projects': {
       name: 'Projects',
       items: [
@@ -34,6 +26,7 @@ export const fileSystem = {
         { id: 'shellmail', name: 'shellmail.ai', type: 'alias', url: 'https://shellmail.ai' },
         { id: 'productcasestudies', name: 'productcasestudies.com', type: 'alias', url: 'https://productcasestudies.com' },
         { id: 'smarterdomainsearch', name: 'Smarter Domain Search', type: 'alias', url: 'https://smarterdomainsearch.com' },
+        { id: 'last-transmission', name: 'Last Transmission', type: 'alias', url: 'https://last-transmission-ten.vercel.app' },
       ]
     },
     'subscribe': {
@@ -57,7 +50,6 @@ export const fileSystem = {
       name: 'Macintosh HD',
       items: [
         { id: 'about-me-alias', name: 'About Me', type: 'folder-alias', target: 'about-me' },
-        { id: 'portfolio-alias', name: 'My Portfolio', type: 'folder-alias', target: 'portfolio' },
         { id: 'projects-alias', name: 'Projects', type: 'folder-alias', target: 'projects' },
         { id: 'subscribe-alias', name: 'Subscribe', type: 'folder-alias', target: 'subscribe' },
         { id: 'games-alias', name: 'Games', type: 'folder-alias', target: 'games' },
@@ -74,13 +66,15 @@ export const fileSystem = {
       title: 'Bio',
       content: `Hi there 👋! I'm Aaron Batchelder. Thanks for stopping by and feel free to say hi! Oh, and don't forget to check out the Games folder before you leave. There are a few classics in there.
 
-By nature, I'm a builder - and a product leader with 13+ years shipping B2C and B2B2C products. I got my start in 2011 as an entrepreneur in mobile (7M+ downloads, exited), and I'm as comfortable taking a product from 0→1 as I am evolving a mature platform and growing the teams that ship them.
+I'm a builder-first product leader with 15+ years of shipping products people actually use. Today I'm Chief Product Officer at Becoming You Labs, where I work on an AI-native team and ship PRs every day across design, product and engineering. I design, spec and ship with AI agents, end to end.
 
-Today, I'm CPO at Becoming You Labs. Previously I was Director of Product at Teachable, a creator economy platform that's powered $2B+ in sales.
+Before that, I spent five years as Head of Product at Teachable, a creator economy platform that's powered $2B+ in sales, leading eight product teams across commerce, trust and safety, growth and APIs.
 
-I stay closer to the craft than most product leaders. I build tools myself, regularly prototype and experiment with AI, and train teams to do the same.
+Earlier, I founded Social Mason, which passed 7 million downloads before it was acquired, and co-founded Laughable, once the highest-rated podcast app in the App Store. I also ran WeWork's global conference room and desk booking product, and worked on products for TB12, Hibbett Sports and Vanguard at Prolific Interactive.
 
-Outside of work, you'll find me foraging wild apples in the fall, hanging with my family, or up late after my toddler goes to bed building side projects with my llama friends (LLMs).
+I still build on nights and weekends, usually after my toddler goes to bed, with my llama friends (LLMs). Lately that's mostly tools for AI agents, like ShellMail (email inboxes for agents). You'll find them in the Projects folder, and I share what I learn along the way on the blog.
+
+Outside of work, you'll find me foraging wild apples in the fall or hanging with my family.
 
 Feel free to reach out any time at aaronmb7@gmail.com.`
     },
@@ -97,78 +91,6 @@ Feel free to reach out about product,
 side projects, or just to say hi!`
     },
 
-    project1: {
-      title: 'Dispute Drop',
-      content: `DISPUTE DROP
-Stripe Dashboard Extension
-
-OVERVIEW
-A Stripe Apps project that provides fraud prevention tools directly in the Stripe dashboard.
-
-MY ROLE
-Product Manager & Developer
-
-THE PROBLEM
-Merchants lose significant revenue to fraudulent chargebacks with no easy way to dispute them from within Stripe.
-
-THE SOLUTION
-Built a dashboard extension that:
-• Identifies high-risk transactions
-• Automates evidence collection
-• Streamlines the dispute process
-
-RESULTS
-• 40% reduction in chargeback rate
-• 60% faster dispute resolution
-• 95% merchant satisfaction
-
-TECH STACK
-TypeScript, React, Stripe UI Extension SDK`
-    },
-
-    project2: {
-      title: 'Project Two',
-      content: `PROJECT TWO
-[Description pending]
-
-OVERVIEW
-Coming soon...
-
-MY ROLE
-[Role]
-
-THE PROBLEM
-[Problem statement]
-
-THE SOLUTION
-[Solution description]
-
-RESULTS
-[Outcomes]`
-    },
-
-    project3: {
-      title: 'Project Three',
-      content: `PROJECT THREE
-[Description pending]
-
-OVERVIEW
-Coming soon...`
-    },
-
-    githubReadme: {
-      title: 'GitHub Read Me',
-      content: `MY OPEN SOURCE WORK
-
-I contribute to various open source projects and maintain a few of my own.
-
-Notable contributions:
-• Project A - Feature X
-• Project B - Bug fixes
-• Project C - Documentation
-
-Visit my GitHub profile to see all repositories and contributions.`
-    },
 
     whySubscribe: {
       title: 'Why Subscribe',

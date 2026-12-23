@@ -4,13 +4,15 @@ const PHOTO_URL = '/images/aaron-photo.jpeg';
 
 const BIO_CONTENT = `Hi there! I'm Aaron Batchelder. Thanks for stopping by and feel free to say hi! Oh, and don't forget to check out the Games folder before you leave. There are a few classics in there.
 
-By nature, I'm a builder - and a product leader with 13+ years shipping B2C and B2B2C products. I got my start in 2011 as an entrepreneur in mobile (7M+ downloads, exited), and I'm as comfortable taking a product from 0→1 as I am evolving a mature platform and growing the teams that ship them.
+I'm a builder-first product leader with 15+ years of shipping products people actually use. Today I'm Chief Product Officer at Becoming You Labs, where I work on an AI-native team and ship PRs every day across design, product and engineering.
 
-Today, I'm CPO at Becoming You Labs. Previously I was Director of Product at Teachable, a creator economy platform that's powered $2B+ in sales.
+Before that, I spent five years as Head of Product at Teachable, a creator economy platform that's powered $2B+ in sales, leading eight product teams across commerce, trust and safety, growth and APIs.
 
-I stay closer to the craft than most product leaders. I build tools myself, regularly prototype and experiment with AI, and train teams to do the same.
+Earlier, I founded Social Mason, which passed 7 million downloads before it was acquired, and co-founded Laughable, once the highest-rated podcast app in the App Store. I also ran WeWork's global conference room and desk booking product, and worked on products for TB12, Hibbett Sports and Vanguard at Prolific Interactive.
 
-Outside of work, you'll find me foraging wild apples in the fall, hanging with my family, or up late after my toddler goes to bed building side projects with my llama friends (LLMs).`;
+I still build on nights and weekends, usually after my toddler goes to bed, with my llama friends (LLMs). Lately that's mostly tools for AI agents, like ShellMail (email inboxes for agents). You'll find them in the Projects folder, and I share what I learn along the way on the blog.
+
+Outside of work, you'll find me foraging wild apples in the fall or hanging with my family.`;
 
 const CONTACT_LINKS = [
   { label: 'Email', value: 'aaronmb7@gmail.com', href: 'mailto:aaronmb7@gmail.com' },
@@ -30,7 +32,7 @@ export function AboutMeWindow({ windowProps }) {
           />
           <div className="about-me-intro">
             <h1 className="about-me-name">Aaron Batchelder</h1>
-            <p className="about-me-title">CPO at Becoming You Labs</p>
+            <p className="about-me-title">Exited founder and CPO. I design, spec and ship with AI agents, end to end.</p>
           </div>
         </div>
 
